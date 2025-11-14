@@ -1,0 +1,27 @@
+{
+  "name": "@log-analytics/shared",
+  "version": "1.0.0",
+  "description": "Shared interfaces and types for Log Analytics Platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "typescript",
+    "interfaces",
+    "shared",
+    "log-analytics"
+  ],
+  "author": "Rashad Ataf",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "src/**/*"
+  ]
+}
